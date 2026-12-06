@@ -1,0 +1,12 @@
+{
+  "name": "huurbaken",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Huurbaken — bilingual (NL/EN) lead-generation website. Fictional company, test data only.",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && npx --yes serve dist -l 4173",
+    "dev": "node build.mjs && python3 -m http.server 4173 --directory dist"
+  }
+}
