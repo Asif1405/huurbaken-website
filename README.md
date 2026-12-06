@@ -20,3 +20,10 @@ python3 -m http.server 4173 --directory dist   # open http://localhost:4173
 2. Netlify → Add new site → Import from Git. Build command `node build.mjs`, publish dir `dist` (already in `netlify.toml`). HTTPS is automatic.
 3. Set env var `SITE_URL` to the final URL (for canonical/hreflang/sitemap), redeploy.
 4. Site settings → Forms → enable notifications to your email.
+
+## Brand identity
+- **Logo files:** [`public/assets/logo.svg`](public/assets/logo.svg) (light backgrounds), [`logo-white.svg`](public/assets/logo-white.svg) (dark backgrounds), favicon [`favicon.svg`](public/assets/favicon.svg). Concept: a house with an amber beacon on the roof (*huur* = rent, *baken* = beacon).
+- **Colors:** Forest `#0F3D3E` (primary), Beacon `#E8A33D` (accent), Beacon dark `#C9821A`, Cream `#F7F3EA` (background), Sand `#EAE2D0`, Ink `#12201F` (text).
+- **Fonts:** Fraunces (headings, wordmark) and Inter (body/UI), via Google Fonts.
+
+Full details in [BRAND.md](BRAND.md).
